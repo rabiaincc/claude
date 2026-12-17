@@ -100,3 +100,13 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 .4em; }
 @media (max-width: 560px) {
   .nav nav a:not(.btn) { display: none; }
 }
+
+.note { font-size: .9rem; color: var(--muted); margin-top: 1.5rem; font-style: italic; }
+.recipes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+.recipe { background: #fff; border-radius: var(--radius); padding: 1.6rem; box-shadow: 0 6px 20px rgba(0,0,0,.05); border-top: 5px solid var(--green); }
+.recipe h3 { margin: 0 0 .2em; }
+.recipe h4 { margin: 1em 0 .3em; color: var(--green); font-size: 1rem; }
+.recipe ul { margin: 0; padding-left: 1.2rem; color: var(--text); }
+.recipe p { margin: 0; color: var(--muted); }
+.recipe .meta { font-size: .85rem; color: var(--gold); font-weight: 600; }
+.site-footer p { margin: .2rem 0; }

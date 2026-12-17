@@ -2,7 +2,7 @@
 
 inciaronya markasının tanıtım web sitesi (aronya ürünleri).
 
-- `index.html`: tek sayfalık site (Aronya nedir, Ürünler, Nasıl tüketilir, İletişim)
+- `index.html`: tek sayfalık site (Aronya nedir, Faydaları, Ürünler, Nasıl tüketilir, Tarifler, İletişim)
 - `styles.css`: tasarım
 - `assets/logo.svg`, `assets/logo-mark.svg`: logo
 
