@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="inciaronya">
+  <defs>
+    <radialGradient id="b" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#4a5866"/>
+      <stop offset="0.55" stop-color="#232c35"/>
+      <stop offset="1" stop-color="#12171c"/>
+    </radialGradient>
+  </defs>
+  <g>
+    <path d="M60 14 C60 26 58 34 54 44" fill="none" stroke="#2f5d3a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M60 20 C74 6 96 8 104 16 C92 30 72 32 60 20 Z" fill="#3f7a4b"/>
+    <path d="M60 20 C78 16 92 14 104 16" fill="none" stroke="#2a5634" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M58 24 C46 12 28 14 22 22 C32 32 48 34 58 24 Z" fill="#6c9a5b"/>
+    <circle cx="40" cy="66" r="21" fill="url(#b)"/>
+    <circle cx="80" cy="66" r="21" fill="url(#b)"/>
+    <circle cx="60" cy="94" r="21" fill="url(#b)"/>
+    <g fill="none" stroke="#0c1014" stroke-width="1.6" stroke-linecap="round">
+      <path d="M40 48 l0 4 M37 50 l6 0"/>
+      <path d="M80 48 l0 4 M77 50 l6 0"/>
+    </g>
+    <circle cx="33" cy="58" r="5" fill="#f5efe2"/>
+    <circle cx="73" cy="58" r="3.2" fill="#f5efe2" opacity="0.75"/>
+    <circle cx="53" cy="86" r="3.2" fill="#f5efe2" opacity="0.75"/>
+  </g>
+  <text x="126" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="52" letter-spacing="0.5">
+    <tspan fill="#2f5d3a" font-style="italic">inci</tspan><tspan fill="#1e252c" font-weight="bold">aronya</tspan>
+  </text>
+</svg>
