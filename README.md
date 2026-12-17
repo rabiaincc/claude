@@ -1,8 +1,8 @@
 # inciaronya
 
-inciaronya markasının tanıtım web sitesi (aronya ürünleri).
+inciaronya markasının tanıtım web sitesi (Bursa Nilüfer aronya tarlası).
 
-- `index.html`: tek sayfalık site (Aronya nedir, Faydaları, Ürünler, Nasıl tüketilir, Tarifler, İletişim)
+- `index.html`: tek sayfalık site (Aronya nedir, Faydaları, Nasıl tüketilir, Tarifler, Tarlamız, İletişim)
 - `styles.css`: tasarım
 - `assets/logo.svg`, `assets/logo-mark.svg`: logo
 
