@@ -219,19 +219,18 @@
       <div class="container contact">
         <div>
           <h2>Bize ulaşın</h2>
-          <p>Aronya hakkında merak ettikleriniz, tarifleriniz ya da tarlamızla ilgili sorularınız için bize yazın. Tarladan güncel fotoğraflar ve hasat zamanı haberleri için Instagram sayfamızı takip edebilirsiniz.</p>
+          <p>İlk hasattan haberdar olmak, ön sipariş vermek ya da bilgi edinmek için bize e-posta gönderin. Tarlamız Bursa Nilüfer'de. Tarladan güncel fotoğraflar ve hasat haberleri için Instagram sayfamızı da takip edebilirsiniz.</p>
           <ul class="contact-list">
-            <li>E-posta: <a href="mailto:info@example.com">info@example.com</a></li>
-            <li>Telefon: +90 5xx xxx xx xx</li>
+            <li>E-posta: <a href="mailto:inciaronya@gmail.com">inciaronya@gmail.com</a></li>
             <li>Instagram: <a href="https://www.instagram.com/inciaronya" target="_blank" rel="noopener">@inciaronya</a></li>
           </ul>
         </div>
-        <form class="contact-form" onsubmit="event.preventDefault(); this.querySelector('.form-note').hidden = false;">
-          <label>Adınız <input type="text" required></label>
-          <label>E-posta <input type="email" required></label>
-          <label>Mesajınız <textarea rows="4" required></textarea></label>
+        <form class="contact-form" action="mailto:inciaronya@gmail.com" method="post" enctype="text/plain">
+          <label>Adınız <input type="text" name="Ad" required></label>
+          <label>E-posta <input type="email" name="E-posta" required></label>
+          <label>Mesajınız <textarea rows="4" name="Mesaj" required></textarea></label>
           <button class="btn" type="submit">Gönder</button>
-          <p class="form-note" hidden>Teşekkürler! Form henüz bağlı değil, lütfen e-posta ile ulaşın.</p>
+          <p class="form-note">Gönder'e bastığınızda e-posta uygulamanız açılır.</p>
         </form>
       </div>
     </section>
