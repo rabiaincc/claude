@@ -2,8 +2,8 @@
   --green: #2f5d3a;
   --green-light: #6c9a5b;
   --berry: #1e252c;
-  --cream: #faf6ee;
-  --sand: #f1e9d8;
+  --cream: #f8f4f7;
+  --sand: #efe8ec;
   --gold: #c9a24a;
   --text: #2a2f33;
   --muted: #5f676d;
@@ -38,13 +38,13 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 .4em; }
 .btn-ghost:hover { background: var(--green); color: #fff; }
 .btn-small { padding: .45em 1.1em; }
 
-.site-header { position: sticky; top: 0; background: rgba(250,246,238,.92); backdrop-filter: blur(8px); z-index: 10; border-bottom: 1px solid #e6dcc7; }
+.site-header { position: sticky; top: 0; background: rgba(248,244,247,.92); backdrop-filter: blur(8px); z-index: 10; border-bottom: 1px solid #e5dce4; }
 .nav { display: flex; align-items: center; justify-content: space-between; padding: .6rem 0; gap: 1rem; flex-wrap: wrap; }
 .nav nav { display: flex; gap: 1.4rem; align-items: center; flex-wrap: wrap; }
 .nav nav a { text-decoration: none; color: var(--berry); font-weight: 500; }
 .nav nav a.btn { color: #fff; }
 
-.hero { padding: 4rem 0 5rem; background: radial-gradient(circle at 80% 30%, #e4ecd9 0, transparent 55%); }
+.hero { padding: 4rem 0 5rem; background: radial-gradient(circle at 80% 30%, #ebe3f0 0, transparent 55%); }
 .hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: center; }
 .eyebrow { text-transform: uppercase; letter-spacing: .15em; color: var(--gold); font-weight: 700; font-size: .85rem; margin: 0; }
 .lead { font-size: 1.15rem; color: var(--muted); max-width: 34em; }
