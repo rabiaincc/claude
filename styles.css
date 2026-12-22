@@ -124,3 +124,13 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 .4em; }
   .hero-art .hero-photo { width: 100%; max-width: 320px; }
   .gallery { grid-template-columns: 1fr 1fr; }
 }
+
+/* Sık sorulan sorular */
+.faq { max-width: 800px; margin-top: 2rem; display: grid; gap: .8rem; }
+.faq details { background: #fff; border-radius: var(--radius); box-shadow: 0 6px 20px rgba(0,0,0,.05); }
+.faq summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.1rem 1.4rem; cursor: pointer; font-weight: 600; color: var(--berry); list-style: none; border-radius: var(--radius); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--green); font-size: 1.5rem; line-height: 1; }
+.faq details[open] summary::after { content: "−"; }
+.faq summary:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+.faq p { margin: 0; padding: 0 1.4rem 1.2rem; color: var(--muted); }
