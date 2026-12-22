@@ -134,3 +134,11 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 .4em; }
 .faq details[open] summary::after { content: "−"; }
 .faq summary:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
 .faq p { margin: 0; padding: 0 1.4rem 1.2rem; color: var(--muted); }
+
+/* Çerez onayı */
+.link-button { background: none; border: 0; padding: .4rem; font: inherit; color: var(--green); text-decoration: underline; cursor: pointer; }
+.cookie { position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 20; max-width: 640px; margin: 0 auto; background: #fff; border-radius: var(--radius); padding: 1.1rem 1.3rem; box-shadow: 0 10px 40px rgba(30,37,44,.25); }
+.cookie[hidden] { display: none; }
+.cookie p { margin: 0 0 .9rem; font-size: .92rem; }
+.cookie-actions { display: flex; gap: .8rem; }
+.cookie-actions .btn { flex: 1; }
